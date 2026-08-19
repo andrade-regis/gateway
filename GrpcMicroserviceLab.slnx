@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" Id="5ddfc928-84df-4997-a4f0-4f8f134c040c" />
+  <Project Path="Contracts/Contracts.csproj" Id="b2daaa86-8417-41de-bdec-f9758c197e25" />
+  <Project Path="NotificationService/NotificationService.csproj" Id="288214f7-67ad-4d0a-a438-078d4a7d0c91" />
+  <Project Path="OrderService/OrderService.csproj" Id="5c449b75-7dc1-460c-87ff-a74c44923996" />
+</Solution>
